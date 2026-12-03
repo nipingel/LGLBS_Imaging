@@ -31,13 +31,12 @@ def main():
     #casalog.filter('DEBUG2')   
     ## define tclean variables below
     ## image output properties
-    im_size = 8500
-    field_id = 'M33*'
+    im_size = [2048, 2048]
+    field_id = 'W*'
     cell_size = '0.75arcsec'
     restore_beam = 'common'
     ## automasking parameters ##
-    use_mask = 'user'
-    mask = 'M33_SDMask_chan263_264.mask'
+    use_mask = 'pb'
     sidelobe_threshold = 2.5
     noise_threshold = 3.5
     min_beam_frac = 0.3
@@ -50,7 +49,7 @@ def main():
     deconvolver_mode = 'multiscale'
     ms_scales = [0, 8, 16, 32, 64, 128, 256]
     tot_niter = 100000 
-    min_threshold = '0.60mJy'
+    min_threshold = '1.45mJy'
     restart_parameter = False
     ## tclean dictionary
     tclean_params={
